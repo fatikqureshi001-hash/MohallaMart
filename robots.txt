@@ -1,0 +1,10 @@
+# Placeholder robots.txt – update the Sitemap URL to your real domain.
+User-agent: *
+Allow: /
+Disallow: /customer/
+Disallow: /admin/
+Disallow: /supplier/
+Disallow: /delivery/
+Disallow: /cart.html
+Disallow: /checkout.html
+Sitemap: https://www.example.com/sitemap.xml
